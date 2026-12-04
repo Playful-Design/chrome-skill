@@ -120,7 +120,7 @@ These are starting points: if you ask for a specific mood or lighting, your requ
 
 What makes this skill useful is its reliability. Indeed, the result reads as real chrome and the model sticks to what you asked instead of inventing its own scene. But it never locks you into one look. Your request always comes first, so you can set the reflections, the light, the background or the mode and then the chrome follows. Same button, same skill, six different prompts (GPT Image 2.5 Flare):
 
-![Chrome round button in six variations: default, calm, light, dark mode, milky, outdoor](examples/buttons-round.jpg)
+![Chrome round button in six variations: default, calm, light, dark mode, milky, outdoor](examples/buttons-round.png)
 
 
 ## Comparison on real images 
