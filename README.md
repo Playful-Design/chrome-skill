@@ -154,6 +154,4 @@ Same request, same model, one attempt each; only the skill differs. Each example
 
 ![Bubble lettering: without skill, with skill](examples/bubble-text.jpg)
 
-**"A Y2K logo in chrome: the word HALO in sharp gothic letters with a four-pointed sparkle."** (Nano Banana 2.1)
 
-![Sharp gothic lettering: without skill, with skill](examples/sharp-text.jpg)
