@@ -19,7 +19,13 @@ A milky chrome phone wallpaper with soft waves.
 ```
 
 ## Before and after examples
-## What it solves
+
+## Why this skill exists
+
+### What designers struggle with
+
+Chrome is one of the hardest materials to fake. It has no colour of its own: everything you see on it is a reflection of its surroundings. Getting it right usually means 3D software, a lit studio or an HDR environment, and careful work on the reflections, the highlights and the dark areas that give the metal its volume. Painting it by hand rarely holds up well, one wrong reflection and it reads as grey plastic, flat designs or too reflective with its environment.
+
 ## How it works
 ## Comparison on real images 
 
