@@ -139,9 +139,9 @@ Same request, same model, one attempt each; only the skill differs. Each example
 
 ![Athlete poster: original, without skill, with skill](examples/milky.jpg)
 
-**"Turn the building into chrome."** (Nano Banana 2.1)
+**"Turn the building into sharp style chrome."** (Nano Banana 2.1)
 
-![Dome poster: original, without skill, with skill](examples/building.jpg)
+![Dome poster: original, without skill, with skill (sharp style)](examples/building.jpg)
 
 ### Creating
 
