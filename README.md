@@ -116,6 +116,18 @@ These are starting points: if you ask for a specific mood or lighting, your requ
 - When editing, only the named element changes; layout, outlines, spelling and detail (feathers, folds, engraving) are kept, and the metal never spills onto its surroundings.
 
 
+## Your words come first !
+
+What makes this skill useful is its reliability. Indeed, the result reads as real chrome and the model sticks to what you asked instead of inventing its own scene. But it never locks you into one look. Your request always comes first, so you can set the reflections, the light, the background or the mode and then the chrome follows. Same button, same skill, six different prompts (GPT Image 2.5 Flare):
+
+| Prompt | Result |
+| --- | --- |
+| "A chrome pill-shaped UI button with the label Get started." | ![Default chrome button](examples/button-default.jpg) |
+| "… with almost no reflections: smooth, calm metal." | ![Calm satin chrome button](examples/button-calm.jpg) |
+| "… lighter and brighter." | ![Light bright chrome button](examples/button-light.jpg) |
+| "… darker, dark mode." | ![Dark mode chrome button](examples/button-dark.jpg) |
+| "A milky chrome pill-shaped UI button with the label Get started." | ![Milky chrome button](examples/button-milky.jpg) |
+| "… lit by daylight from outside, reflecting the sky." | ![Chrome button reflecting a blue sky](examples/button-outdoor.jpg) |
 
 
 ## Comparison on real images 
@@ -151,18 +163,3 @@ Same request, same model, one attempt each; only the skill differs. Each example
 **"A Y2K logo in chrome: the word HALO in sharp gothic letters with a four-pointed sparkle."** (Nano Banana 2.1)
 
 ![Sharp gothic lettering: without skill, with skill](examples/sharp-text.jpg)
-
-## Your words come first !
-
-What makes this skill useful is its reliability. Indeed, the result reads as real chrome and the model sticks to what you asked instead of inventing its own scene. But it never locks you into one look. Your request always comes first, so you can set the reflections, the light, the background or the mode and then the chrome follows. Same button, same skill, six different prompts (GPT Image 2.5 Flare):
-
-| Prompt | Result |
-| --- | --- |
-| "A chrome pill-shaped UI button with the label Get started." | ![Default chrome button](examples/button-default.jpg) |
-| "… with almost no reflections: smooth, calm metal." | ![Calm satin chrome button](examples/button-calm.jpg) |
-| "… lighter and brighter." | ![Light bright chrome button](examples/button-light.jpg) |
-| "… darker, dark mode." | ![Dark mode chrome button](examples/button-dark.jpg) |
-| "A milky chrome pill-shaped UI button with the label Get started." | ![Milky chrome button](examples/button-milky.jpg) |
-| "… lit by daylight from outside, reflecting the sky." | ![Chrome button reflecting a blue sky](examples/button-outdoor.jpg) |
-
-
