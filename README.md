@@ -126,9 +126,9 @@ Same request, same model, one attempt each; only the skill differs. Each example
 
 ![Sachet on ice: original, without skill, with skill](examples/marin.jpg)
 
-**"Turn the person into chrome."** (GPT Image 2.5 Flare)
+**"Turn the person into mill chrome."** (GPT Image 2.5 Flare)
 
-![Athlete poster: original, without skill, with skill](examples/athlete.jpg)
+![Athlete poster: original, without skill, with skill](examples/milky.jpg)
 
 **"Turn the building into chrome."** (Nano Banana 2.1)
 
