@@ -143,7 +143,7 @@ Same request, same model, one attempt each; only the skill differs. Each example
 
 ![Dome poster: original, without skill, with skill (sharp style)](examples/building.jpg)
 
-*With the skill, the dome becomes sharp mirror chrome that reflects the sky of the poster. Without it, the metal is softer, closer to satin or brushed steel.*
+*With the skill, you have the option to  reflect light and color of the design for realism. Without it, you are limited to a brushed steel.*
 ### Creating
 
 **"A liquid chrome desktop wallpaper."** (Gemini 3 Pro Image)
