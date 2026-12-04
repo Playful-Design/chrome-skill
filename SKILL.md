@@ -3,6 +3,7 @@ name: chrome-image
 description: Makes realistic polished chrome in images, turns an element of an existing image (lettering, logo, icon, ornament, an object, a person, a building, water, a background) into chrome, or creates a chrome object, lettering, logo, Y2K shape or wallpaper (in base, dark or milky mode). Use when the user asks for chrome, liquid metal, mirror metal, silver or Y2K metal in an image.
 ---
 
+
 # Skill: realistic polished chrome (images)
 
 ## 1. What chrome is (always)
@@ -34,7 +35,7 @@ These guides are starting points: the reflected room may turn, its lights may be
 ## 4. Modes
 - **base** (default): clean polished chrome; when creating, on a light neutral grey backdrop with a soft contact shadow.
 - **dark**: the metal stays silver mirror chrome; only the world is dark: a near-black backdrop and dim reflections with a few large soft bright shapes. Never a black glossy object (obsidian, black plastic).
-- **milky**: soft, pale, low-contrast satin chrome, like liquid pearl-grey metal; it reflects only a soft, even, pale light, as if under a white overcast sky, but that light exists only as gentle gradients inside the metal: no clouds, no sky, no horizon drawn anywhere in the picture. No guide, keep it free, no rainbow sheen.
+- **milky**: soft, pale, low-contrast satin chrome, like liquid pearl metal in a neutral pearl tone with a slight warm undertone, halfway between cool silver-grey and ivory (not yellow or beige); the darkest tones are soft mid greys, never black; it reflects only a soft, even, pale light, as if under a white overcast sky, but that light exists only as gentle gradients inside the metal: no clouds, no sky, no horizon drawn anywhere in the picture. No guide, keep it free, no rainbow sheen.
 
 ## 5. Editing an existing image
 - Change only what the user names. Keep the composition, the layout, the exact outlines and letterforms, the other elements and the background, unless asked otherwise.
