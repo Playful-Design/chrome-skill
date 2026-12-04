@@ -1,5 +1,5 @@
 ---
-name: chrome-image
+name: chrome-skill
 description: Makes realistic polished chrome in images, turns an element of an existing image (lettering, logo, icon, ornament, an object, a person, a building, water, a background) into chrome, or creates a chrome object, lettering, logo, Y2K shape or wallpaper (in base, dark or milky mode). Use when the user asks for chrome, liquid metal, mirror metal, silver or Y2K metal in an image.
 ---
 
