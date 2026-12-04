@@ -8,6 +8,12 @@ An Agent Skill that helps an image model make realistic polished chrome. You can
 npx skills add Playful-Design/chrome-skill
 ```
 
+Or clone it straight into your skills folder, `~/.claude/skills/` (every project) or `.claude/skills/` (one project):
+
+```sh
+git clone https://github.com/Playful-Design/chrome-skill.git ~/.claude/skills/chrome-skill
+```
+
 Then ask in plain words, with or without an image:
 
 ```
