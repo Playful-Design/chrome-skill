@@ -116,7 +116,7 @@ These are starting points: if you ask for a specific mood or lighting, your requ
 - When editing, only the named element changes; layout, outlines, spelling and detail (feathers, folds, engraving) are kept, and the metal never spills onto its surroundings.
 
 
-## Your words come first !
+## Your direction comes first
 
 What makes this skill useful is its reliability. Indeed, the result reads as real chrome and the model sticks to what you asked instead of inventing its own scene. But it never locks you into one look. Your request always comes first, so you can set the reflections, the light, the background or the mode and then the chrome follows. Same button, same skill, six different prompts (GPT Image 2.5 Flare):
 
