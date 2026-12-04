@@ -122,6 +122,11 @@ What makes this skill useful is its reliability. Indeed, the result reads as rea
 
 ![Chrome pill and round buttons in six variations: default, calm, light, dark mode, milky, outdoor](examples/buttons-grid.jpg)
 
+
+| default | "almost no reflections" | "lighter and brighter" | "darker, dark mode" | "milky chrome" | "lit by daylight, reflecting the sky" |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| <img src="examples/round-default.png" width="120"> | <img src="examples/round-calm.png" width="120"> | <img src="examples/round-light.png" width="120"> | <img src="examples/round-dark.png" width="120"> | <img src="examples/round-milky.png" width="120"> | <img src="examples/round-outdoor.png" width="120"> |
+
 ## Comparison on real images 
 
 ### Examples: without and with the skill on real designs
