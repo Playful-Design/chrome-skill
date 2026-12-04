@@ -152,9 +152,17 @@ Same request, same model, one attempt each; only the skill differs. Each example
 
 ![Sharp gothic lettering: without skill, with skill](examples/sharp-text.jpg)
 
-## What problems it solves
+## Your words come first !
 
-- **The scene gets replaced.** Without the skill, image models often drop the object into a forest, a dungeon or a neon backdrop when asked for a chrome object.
-- **Lettering loses its style.** "Gothic" becomes merely angular, "bubble" becomes flat.
-- **A studio is forced onto real images.** Edited objects reflect light boxes instead of the sky or room they sit in.
-- **Dark mode turns black.** The object becomes black glass instead of silver on a dark background.
+What makes this skill useful is its reliability. Indeed, the result reads as real chrome and the model sticks to what you asked instead of inventing its own scene. But it never locks you into one look. Your request always comes first, so you can set the reflections, the light, the background or the mode and then the chrome follows. Same button, same skill, six different prompts (GPT Image 2.5 Flare):
+
+| Prompt | Result |
+| --- | --- |
+| "A chrome pill-shaped UI button with the label Get started." | ![Default chrome button](examples/button-default.jpg) |
+| "… with almost no reflections: smooth, calm metal." | ![Calm satin chrome button](examples/button-calm.jpg) |
+| "… lighter and brighter." | ![Light bright chrome button](examples/button-light.jpg) |
+| "… darker, dark mode." | ![Dark mode chrome button](examples/button-dark.jpg) |
+| "A milky chrome pill-shaped UI button with the label Get started." | ![Milky chrome button](examples/button-milky.jpg) |
+| "… lit by daylight from outside, reflecting the sky." | ![Chrome button reflecting a blue sky](examples/button-outdoor.jpg) |
+
+
