@@ -1,6 +1,6 @@
 # chrome-skill
 
-An Agent Skill that helps an image model make realistic polished chrome. You can either turn an element of an existing image into chrome (lettering, a logo, an object, a person, a building, water) or create a chrome object, lettering, logo, Y2K shape or wallpaper, in base, dark or milky mode.
+An Agent Skill that helps an image model make realistic polished chrome. You can either turn an element of an existing image into chrome (lettering, a logo, an object, a person, a building, water) or create a chrome object, lettering, logo, Y2K shape or wallpaper, in default, dark or milky mode.
 
 ## Install
 
@@ -104,7 +104,7 @@ These are starting points: if you ask for a specific mood or lighting, your requ
 
 | Mode | Look |
 | --- | --- |
-| **base** (default) | Clean, bright polished chrome |
+| **default**  | Clean, bright polished chrome |
 | **dark** | The metal stays silver; only the world around it is dark. Never black obsidian |
 | **milky** | Soft, pale, low-contrast satin chrome, like liquid pearl-grey metal |
 
