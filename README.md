@@ -26,6 +26,17 @@ A milky chrome phone wallpaper with soft waves.
 
 Chrome is one of the hardest materials to fake. It has no colour of its own: everything you see on it is a reflection of its surroundings. Getting it right usually means 3D software, a lit studio or an HDR environment, and careful work on the reflections, the highlights and the dark areas that give the metal its volume. Painting it by hand rarely holds up well, one wrong reflection and it reads as grey plastic, flat designs or too reflective with its environment.
 
+### What models struggle with
+
+Image models already know roughly what chrome looks like, but they keep making the same mistakes:
+
+- **The scene gets replaced** : Asked for a chrome object, they drop it into a forest, a dungeon or a neon street.
+- **A studio is forced onto real images** :  An edited object reflects light boxes and a glass roof instead of the sky or room it sits in, and the studio sometimes appears in the picture itself.
+- **The metal gets flattened**  : Wallpapers turn into pure black and white, or a flat panel with a ceiling above it, instead of thick liquid metal.
+- **Lettering loses its style** : "Gothic" becomes merely angular, "bubble" becomes flat, and neon or rainbow tints creep in.
+- **Dark mode turns black** : The object becomes black glass instead of silver on a dark background.
+- **Edits spill over** : Neighbouring elements turn silver, or the metal mirrors the text printed around it.
+  
 ## How it works
 ## Comparison on real images 
 
