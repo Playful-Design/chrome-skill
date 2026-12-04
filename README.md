@@ -12,9 +12,8 @@ npx skills add Playful-Design/chrome-skill
 ## What it solves
 ## How it works
 ## Comparison on real images 
-## License
 
-## Examples: without and with the skill
+### Examples: without and with the skill on real designs
 
 Same request, same model, one attempt each; only the skill differs. Each example shows the model where the difference is clearest.
 
