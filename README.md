@@ -20,6 +20,43 @@ A milky chrome phone wallpaper with soft waves.
 
 ## Before and after examples
 
+### Creating from scratch
+
+Same request and same model; on the left without the skill, on the right with it.
+
+Prompt: "Create a liquid chrome wallpaper with deep glossy folds and soft silver reflections." 
+
+| Before · no skill | After · with skill |
+| --- | --- |
+| ![Before: repetitive striped metal](examples/background-before.jpg) | ![After: thick liquid silver with deep folds](examples/background-after.jpg) |
+
+Prompt: "A chrome logo for a music app called ECHO: a round sound-wave icon next to the word ECHO." 
+
+| Before · no skill | After · with skill |
+| --- | --- |
+| ![Before: flat chrome logo on black](examples/logo-before.jpg) | ![After: polished chrome logo in relief](examples/logo-after.jpg) |
+
+Prompt: "A chrome Instagram logo on a dark background." 
+
+| Before · no skill | After · with skill |
+| --- | --- |
+| ![Before: thin pinkish metal outline](examples/instagram-before.jpg) | ![After: thick polished chrome logo](examples/instagram-after.jpg) |
+
+### Turning an existing image into chrome
+
+Prompt: "Turn the black lettering of this post into chrome. Keep everything else as it is." 
+
+| Original | With skill |
+| --- | --- |
+| ![Original: poster with black lettering](examples/type-original.jpg) | ![With skill: chrome lettering, rest of the poster unchanged](examples/type-after.jpg) |
+
+Prompt: "Turn the statue into chrome." 
+
+| Original | With skill |
+| --- | --- |
+| ![Original: white marble statue of a woman](examples/sculpture-original.jpg) | ![With skill: the same statue in polished chrome](examples/sculpture-after.jpg) |
+
+
 ## Why this skill exists
 
 ### What designers struggle with
