@@ -7,3 +7,41 @@ An Agent Skill that helps an image model make realistic polished chrome. You can
 ```sh
 npx skills add Playful-Design/chrome-skill
 ```
+## Examples: without and with the skill
+
+Same request, same model, one attempt each; only the skill differs. Each example shows the model where the difference is clearest.
+
+### Editing an existing image
+
+**"Turn the ice and the water around the sachet into chrome. Keep the sachet and the tennis balls as they are."** (Gemini 3 Pro Image)
+
+![Sachet on ice: original, without skill, with skill](examples/marin.jpg)
+
+**"Turn the person into chrome."** (GPT Image 2.5 Flare)
+
+![Athlete poster: original, without skill, with skill](examples/athlete.jpg)
+
+**"Turn the building into chrome."** (Nano Banana 2.1)
+
+![Dome poster: original, without skill, with skill](examples/building.jpg)
+
+### Creating
+
+**"A liquid chrome desktop wallpaper."** (Gemini 3 Pro Image)
+
+![Wallpaper: without skill, with skill](examples/wallpaper.jpg)
+
+**"A dark-mode poster: the word JUICY in puffy bubble chrome letters with liquid chrome drips."** (Gemini 3 Pro Image)
+
+![Bubble lettering: without skill, with skill](examples/bubble-text.jpg)
+
+**"A Y2K logo in chrome: the word HALO in sharp gothic letters with a four-pointed sparkle."** (Nano Banana 2.1)
+
+![Sharp gothic lettering: without skill, with skill](examples/sharp-text.jpg)
+
+## What problems it solves
+
+- **The scene gets replaced.** Without the skill, image models often drop the object into a forest, a dungeon or a neon backdrop when asked for a chrome object.
+- **Lettering loses its style.** "Gothic" becomes merely angular, "bubble" becomes flat.
+- **A studio is forced onto real images.** Edited objects reflect light boxes instead of the sky or room they sit in.
+- **Dark mode turns black.** The object becomes black glass instead of silver on a dark background.
