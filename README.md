@@ -36,12 +36,6 @@ Prompt: "A chrome logo for a music app called ECHO: a round sound-wave icon next
 | --- | --- |
 | ![Before: flat chrome logo on black](examples/logo-before.jpg) | ![After: polished chrome logo in relief](examples/logo-after.jpg) |
 
-Prompt: "A chrome Instagram logo on a dark background." 
-
-| Before · no skill | After · with skill |
-| --- | --- |
-| ![Before: thin pinkish metal outline](examples/instagram-before.jpg) | ![After: thick polished chrome logo](examples/instagram-after.jpg) |
-
 ### Turning an existing image into chrome
 
 Prompt: "Turn the black lettering of this post into chrome. Keep everything else as it is." 
@@ -73,8 +67,53 @@ Image models already know roughly what chrome looks like, but they keep making t
 - **Lettering loses its style** : "Gothic" becomes merely angular, "bubble" becomes flat, and neon or rainbow tints creep in.
 - **Dark mode turns black** : The object becomes black glass instead of silver on a dark background.
 - **Edits spill over** : Neighbouring elements turn silver, or the metal mirrors the text printed around it.
-  
+
+### Why use a skill?
+
+Because chrome is only a mirror, the result depends entirely on what the metal reflects. The skill tells the model where that reflected world comes from and what makes the metal read as metal, so you get the same quality from one model to another, in one sentence.
+
+
 ## How it works
+
+
+### 1. Two kinds of requests
+
+| Request | What the chrome reflects |
+| --- | --- |
+| **Editing part of an image**: an object, a person, a building, water | The world of the image itself. The skill first reads whether the picture is outdoors (sky, daylight), indoors (a room, window light) or a flat graphic design (a soft neutral world tinted by the page), then matches the direction, colour and brightness of its light. No studio. |
+| **Creating**, or editing lettering, logos and graphic shapes | A studio chosen for the target, described only as reflections inside the metal. |
+
+### 2. Studios by target
+
+| Target | Look |
+| --- | --- |
+| Sharp shapes: stars, bolts, blades, Y2K and gothic lettering | Crisp chamfered facets, every facet either bright or dark, with a sharp ridge |
+| Bubble and rounded lettering | Round puffy profile, broad smooth highlights, large dark areas below |
+| Small objects: keys, jewellery, bottles | Product-photo look, soft highlights that follow the curves, gentle contrast |
+| Blobs, drips, liquid shapes, sculptures | Pale overhead light, restrained exposure, thick volumes, wide smooth holes |
+| Wallpapers | Only metal, edge to edge, seen from above: thick liquid silver with rounded swells and soft folds; about half of the surface in mid silver greys |
+| Buttons and icons | A balance of the above, with a dark area overhead for round buttons |
+
+These are starting points: if you ask for a specific mood or lighting, your request wins.
+
+### 3. Modes
+
+| Mode | Look |
+| --- | --- |
+| **base** (default) | Clean, bright polished chrome |
+| **dark** | The metal stays silver; only the world around it is dark. Never black obsidian |
+| **milky** | Soft, pale, low-contrast satin chrome, like liquid pearl-grey metal |
+
+### 4. What always applies
+
+- Chrome has no colour of its own: it is a mirror, brighter at grazing angles, and reads through contrast between dark and bright reflections.
+- The metal is still: no sparkles, flares or light sweeps.
+- Lights exist only inside the reflections: no lamps, studio or sky drawn in the picture.
+- When editing, only the named element changes; layout, outlines, spelling and detail (feathers, folds, engraving) are kept, and the metal never spills onto its surroundings.
+
+
+
+
 ## Comparison on real images 
 
 ### Examples: without and with the skill on real designs
