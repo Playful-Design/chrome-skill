@@ -38,6 +38,11 @@ These guides are starting points: the reflected room may turn, its lights may be
 - **dark**: the metal stays silver mirror chrome; only the world is dark: a near-black backdrop and dim reflections with a few large soft bright shapes. Never a black glossy object (obsidian, black plastic).
 - **milky**: soft, pale, low-contrast satin chrome, like liquid pearl metal in a neutral pearl tone with a slight warm undertone, halfway between cool silver-grey and ivory (not yellow or beige); the darkest tones are soft mid greys, never black; it reflects only a soft, even, pale light, as if under a white overcast sky, but that light exists only as gentle gradients inside the metal: no clouds, no sky, no horizon drawn anywhere in the picture. No guide, keep it free, no rainbow sheen.
 
+### Finishes (optional, combine with any mode)
+Use one when the user names it ("diffused chrome", "smooth chrome", "dark diffused chrome"…); without one, the chrome is sharp. A finish changes only how crisp the reflections are: the metal stays neutral silver, with no colour tint, even when editing a picture with strong colours: a finish overrides the rule of matching the colour of the picture's light (keep only its direction and brightness). It still reads as chrome through contrast between darker and brighter areas.
+- **diffused**: polished chrome seen under a soft, even light, like an overcast sky: the reflections are blurred and soft-edged, with gentle contrast and broad bright areas. The surface is clean, even metal: no printed dots, grain or texture on it.
+- **smooth**: soft, malleable, liquid-looking chrome, like molten silver: the reflections become long, soft gradients flowing along the form, with no hard edges between bright and dark. The shape and its detail stay readable.
+
 ## 5. Editing an existing image
 - Change only what the user names. Keep the composition, the layout, the exact outlines and letterforms, the other elements and the background, unless asked otherwise.
 - The chrome stays inside the element's own outline: no metallic sheen, reflections or glow spilling onto the background or neighbouring elements, and nothing around it turns silver. A faint contact reflection where the element touches a surface is fine.
