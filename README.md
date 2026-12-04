@@ -7,6 +7,13 @@ An Agent Skill that helps an image model make realistic polished chrome. You can
 ```sh
 npx skills add Playful-Design/chrome-skill
 ```
+
+## Before and after examples
+## What it solves
+## How it works
+## Comparison on real images 
+## License
+
 ## Examples: without and with the skill
 
 Same request, same model, one attempt each; only the skill differs. Each example shows the model where the difference is clearest.
